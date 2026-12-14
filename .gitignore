@@ -1,0 +1,38 @@
+# Makefile outputs
+/webserv
+/obj/
+*.o
+
+# Compiler, coverage, and profiling outputs
+/build/
+*.d
+*.dSYM/
+*.gcda
+*.gcno
+*.gcov
+gmon.out
+vgcore.*
+/core
+/core.[0-9]*
+
+# Server runtime data (keep the upload directory placeholder trackable)
+/www/main_site/uploads/*
+!/www/main_site/uploads/.gitkeep
+/logs/
+*.log
+
+# Local environment and credentials
+/.aws/
+.env
+.env.local
+.env.*.local
+
+# Editor caches, backups, and OS metadata
+/.cache/clangd/
+/compile_commands.json
+/.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
